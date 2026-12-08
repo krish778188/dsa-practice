@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2073-time-needed-to-buy-tickets](https://github.com/krish778188/dsa-practice/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/krish778188/dsa-practice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/krish778188/dsa-practice/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
+| [2256-minimum-average-difference](https://github.com/krish778188/dsa-practice/tree/master/2256-minimum-average-difference) |
 | [2418-sort-the-people](https://github.com/krish778188/dsa-practice/tree/master/2418-sort-the-people) |
 | [2506-count-pairs-of-similar-strings](https://github.com/krish778188/dsa-practice/tree/master/2506-count-pairs-of-similar-strings) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/krish778188/dsa-practice/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -402,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/krish778188/dsa-practice/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/krish778188/dsa-practice/tree/master/0525-contiguous-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/krish778188/dsa-practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2256-minimum-average-difference](https://github.com/krish778188/dsa-practice/tree/master/2256-minimum-average-difference) |
 | [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/krish778188/dsa-practice/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/krish778188/dsa-practice/tree/master/3364-minimum-positive-sum-subarray) |
 | [3903-smallest-stable-index-i](https://github.com/krish778188/dsa-practice/tree/master/3903-smallest-stable-index-i) |
