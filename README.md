@@ -316,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1221-split-a-string-in-balanced-strings](https://github.com/krish778188/dsa-practice/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/krish778188/dsa-practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1710-maximum-units-on-a-truck](https://github.com/krish778188/dsa-practice/tree/master/1710-maximum-units-on-a-truck) |
+| [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/krish778188/dsa-practice/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/krish778188/dsa-practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/krish778188/dsa-practice/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/krish778188/dsa-practice/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -508,6 +509,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1598-crawler-log-folder](https://github.com/krish778188/dsa-practice/tree/master/1598-crawler-log-folder) |
 | [1844-replace-all-digits-with-characters](https://github.com/krish778188/dsa-practice/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/krish778188/dsa-practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/krish778188/dsa-practice/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/krish778188/dsa-practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2409-count-days-spent-together](https://github.com/krish778188/dsa-practice/tree/master/2409-count-days-spent-together) |
 | [2418-sort-the-people](https://github.com/krish778188/dsa-practice/tree/master/2418-sort-the-people) |
